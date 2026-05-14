@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(superpowers:brainstorming)",
+      "Skill(superpowers:writing-plans)",
+      "Bash(Get-ChildItem -Force)",
+      "Bash(Select-Object Name)",
+      "PowerShell(Get-ChildItem *)"
+    ]
+  }
+}
